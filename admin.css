@@ -1,0 +1,17 @@
+.sqa-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.sqa-table-wrap:focus-visible {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+.sqa-table-wrap .widefat {
+    min-width: 33rem;
+}
+
+.sqa-table-wrap td {
+    overflow-wrap: anywhere;
+}
